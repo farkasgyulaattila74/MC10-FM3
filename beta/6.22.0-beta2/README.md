@@ -29,9 +29,9 @@ differently — if something does, please tell us.
   start BPM 20–300). What the pedal would reject is not sent.
 - **Grid labels follow the switch.** Change a press's block or grid box and the box shows the block's
   short name at once; a box left empty is cleared. (Before, two boxes could both show DLY.)
-- **A lost USB connection should no longer get stuck** on “The device has been lost”: the next Send or
-  Read should connect again, without reloading the page. This has been tested in a browser only, not
-  yet by pulling a real cable.
+- **A lost USB connection no longer gets stuck** on “The device has been lost”: the next Send or Read
+  connects again, without reloading the page. Tested on the pedal by pulling the USB cable and
+  plugging it back in.
 - **A press without a name** shows *no label* and its CC instead of “not set” — it still sends its CC.
 - **Rename, Edit and Use this** stop with a clear message when the pedal cannot send the file, instead
   of reporting success.

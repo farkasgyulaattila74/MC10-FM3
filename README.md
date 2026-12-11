@@ -44,7 +44,7 @@ A beta of the next version is available for testing: [beta/6.22.0-beta2](beta/6.
 - **The effect grid can be arranged in the editor**, including boxes for the on/off presses on A–D.
 - **FACTORY and DEFAULT** in the editor's list of configs, and unsaved changes in the editor are protected.
 
-The firmware and editor v1.36m-beta9 have been tested on the author's pedal (guide v3.2-beta4 not yet); no other players have tested this beta yet. If you try it, please report what you find under **Issues**. The stable version is still the [latest release](https://github.com/farkasgyulaattila74/MC10-FM3/releases/latest) (6.21.5) with the files above.
+The firmware, editor v1.36m-beta9 and guide v3.2-beta4 have been tested on the author's pedal; no other players have tested this beta yet. If you try it, please report what you find under **Issues**. The stable version is still the [latest release](https://github.com/farkasgyulaattila74/MC10-FM3/releases/latest) (6.21.5) with the files above.
 
 ## What you need
 

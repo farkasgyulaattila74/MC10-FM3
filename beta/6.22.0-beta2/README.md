@@ -5,9 +5,9 @@
 > config being renamed, the old editor saves whatever is open in the editor under the new name and
 > deletes the original. v1.36m-beta9 stops and changes nothing.
 
-**This is a beta.** The firmware has been tested on the author's own pedal (two hours of playing; tap
-tempo and FM3 sync fine), and so has editor v1.36m-beta9. Guide v3.2-beta4 has not been checked against
-the pedal yet. No other players have tested this beta yet. The beta runs until **17 December 2026**. The current stable release is 6.21.5.
+**This is a beta.** The firmware, editor v1.36m-beta9 and guide v3.2-beta4 have been tested on the
+author's own pedal (two hours of playing; tap tempo and FM3 sync fine). No other players have tested
+this beta yet. The beta runs until **17 December 2026**. The current stable release is 6.21.5.
 
 ## What's in this folder
 

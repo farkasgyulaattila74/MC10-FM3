@@ -36,15 +36,16 @@ A foot controller layout built for playing live, treating the MC10 like a small 
 
 ## Beta: firmware 6.22.0-beta2 (until 17 December 2026)
 
-A beta of the next version is available for testing: [beta/6.22.0-beta2](beta/6.22.0-beta2). It contains the firmware, editor v1.36m-beta9 and setup guide v3.2-beta4. The folder's README lists what changed since beta1 and how to go back.
+A beta of the next version is available for testing: [beta/6.22.0-beta2](beta/6.22.0-beta2). It contains the firmware, editor v1.36m-beta9, editor v1.36m-beta10 and setup guide v3.2-beta4. The folder's README lists what changed since beta1 and how to go back.
 
-**If you try the beta, use editor v1.36m-beta9.** The older editor in [beta/6.22.0-beta1](beta/6.22.0-beta1) (v1.36m-beta3) can delete a config when Rename fails to read it from the pedal.
+**If you try the beta, use an editor from that folder (v1.36m-beta9 or beta10).** The older editor in [beta/6.22.0-beta1](beta/6.22.0-beta1) (v1.36m-beta3) can delete a config when Rename fails to read it from the pedal.
 
 - **Switches A–D (6–9): scene or on/off.** Each one can stay a scene switch or become an on/off switch that follows an FM3 block, like switches 1–3.
 - **The effect grid can be arranged in the editor**, including boxes for the on/off presses on A–D.
 - **FACTORY and DEFAULT** in the editor's list of configs, and unsaved changes in the editor are protected.
+- **Axe-Fx II CCs** (editor v1.36m-beta10): one button sets the Axe-Fx II default CC numbers in the config you are editing.
 
-The firmware, editor v1.36m-beta9 and guide v3.2-beta4 have been tested on the author's pedal; no other players have tested this beta yet. If you try it, please report what you find under **Issues**. The stable version is still the [latest release](https://github.com/farkasgyulaattila74/MC10-FM3/releases/latest) (6.21.5) with the files above.
+The firmware, editor v1.36m-beta9 and guide v3.2-beta4 have been tested on the author's pedal (editor v1.36m-beta10 only in a browser so far); no other players have tested this beta yet. If you try it, please report what you find under **Issues**. The stable version is still the [latest release](https://github.com/farkasgyulaattila74/MC10-FM3/releases/latest) (6.21.5) with the files above.
 
 ## What you need
 

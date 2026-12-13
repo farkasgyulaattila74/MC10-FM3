@@ -34,6 +34,17 @@ A foot controller layout built for playing live, treating the MC10 like a small 
 
 **Read the setup guide first.** It covers the FM3 settings, assigning the effects, loading the firmware, the editor, and troubleshooting.
 
+## Beta: firmware 6.23.2-font-beta1 (new display font)
+
+A beta with a new look for the display: [beta/6.23.2-font-beta1](beta/6.23.2-font-beta1). It contains the firmware and editor v1.39m-font-beta1. **Use the editor from that folder with this firmware.** The folder's README lists everything that changed since 6.22.0-beta2 and how to go back.
+
+- **FreeSans Bold font** on the whole display, and an editor preview that matches the pedal pixel for pixel.
+- **Font sizes** (7–14 pt) for the grid labels, preset name, scene name and info rows, and movable text rows, with a **Fit rows** button.
+- **Hide the EXP, BATT or volume parts** of the display; a hidden part is also switched off.
+- A config whose rows do not fit still works: the pedal uses the default layout and shows **LAYOUT ERROR**.
+
+It has been tested on the author's pedal; no other players have tested it yet. If you try it, please report what you find under **Issues**. The setup guide does not describe the new display settings yet.
+
 ## Beta: firmware 6.22.0-beta2 (until 17 December 2026)
 
 A beta of the next version is available for testing: [beta/6.22.0-beta2](beta/6.22.0-beta2). It contains the firmware, editor v1.36m-beta9, editor v1.36m-beta10 and setup guide v3.2-beta4. The folder's README lists what changed since beta1 and how to go back.

@@ -36,7 +36,7 @@ A foot controller layout built for playing live, treating the MC10 like a small 
 
 ## Beta: firmware 6.23.2-font-beta1 (new display font)
 
-A beta with a new look for the display: [beta/6.23.2-font-beta1](beta/6.23.2-font-beta1). It contains the firmware and editor v1.39m-font-beta1. **Use the editor from that folder with this firmware.** The folder's README lists everything that changed since 6.22.0-beta2 and how to go back.
+A beta with a new look for the display: [beta/6.23.2-font-beta1](beta/6.23.2-font-beta1). It contains the firmware, editor v1.39m-font-beta1 and the new editor **v2.0m-font-beta3** (a simpler screen: folding panels, undo, Try mode, LED colour suggestions, backup of all configs; same configs as v1.39m, please test it). **Use an editor from that folder with this firmware.** The folder's README lists everything that changed since 6.22.0-beta2 and how to go back.
 
 - **FreeSans Bold font** on the whole display, and an editor preview that matches the pedal pixel for pixel.
 - **Font sizes** (7–14 pt) for the grid labels, preset name, scene name and info rows, and movable text rows, with a **Fit rows** button.

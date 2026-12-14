@@ -1,7 +1,7 @@
 # MC10 for FM3 — firmware 6.23.2-font-beta1 (beta)
 
 > **The firmware and the editor in this folder belong together.**
-> Use editor **v1.39m-font-beta1** with firmware **6.23.2-font-beta1**.
+> Use editor **v1.39m-font-beta1** or the new **v2.0m-font-beta3** with firmware **6.23.2-font-beta1**.
 > For firmware 6.22.0-beta2 use editor **v1.36m** (in `beta/6.22.0-beta2`).
 
 **This is a beta.** It has been tested on the author's own pedal (13 December 2026). No other players
@@ -15,10 +15,52 @@ The switches, MIDI, the FM3 sync and the looper work as in 6.22.0-beta2.
 | File | What it is |
 |---|---|
 | `FM3_MC10Std_C6.23.2-font-beta1.uf2` | The firmware. Load it the same way as before (guide, section 4). |
-| `mc10_konfig_editor_v1.39m-font-beta1.html` | The editor for this firmware. Open it in Chrome or Edge. |
+| `mc10_konfig_editor_v1.39m-font-beta1.html` | The editor for this firmware, tested on the pedal. Open it in Chrome or Edge. |
+| `mc10_konfig_editor_v2.0m-font-beta3.html` | The new editor with a simpler screen (below). Same configs; not fully tested on a pedal yet. |
 
 The setup guide is still v3.2-beta4 (in `beta/6.22.0-beta2`). It does not describe the new display
 settings yet; they are listed below.
+
+## New editor: v2.0m-font-beta3 (for testing)
+
+`mc10_konfig_editor_v2.0m-font-beta3.html` is a new version of the editor with a **new, simpler
+screen**. It works with the same firmware (6.23.2-font-beta1). The configs it makes are the same as
+v1.39m makes: a config saved or sent by one can be opened by the other, byte for byte the same.
+
+**Status:** tested in a browser and on the author's pedal (LED colours). Not all of it has been tried on a
+pedal yet: please test it and report under **Issues**. If something does not work, use v1.39m from this
+folder; it is still here and unchanged.
+
+What is new:
+- **Panels fold up.** Only the switches and the display are open at start; each closed panel shows a
+  one-line summary. A panel with a problem turns red and opens.
+- **Two groups at the top:** *Pedal* (Connect, Read, Configs on pedal, Send, Restart, Back up all) and
+  *File* (Open, Save, Undo, Redo, Cheat sheet). A status line shows whether you are connected, what you
+  are editing, and whether your changes are sent to the pedal and saved to a file. A badge next to Send
+  shows the checks: red = problems, amber = notes, green = OK; click it to see them.
+- **Undo / Redo** (Ctrl+Z / Ctrl+Y), up to 50 steps.
+- **Pick the effect first.** In the switch editor, *Effect* is at the top. When the colour differs from
+  the one suggested for that effect, a **Use …** button appears next to the LED colour (e.g. *Use
+  PURPLE* for Reverb). It changes the colour only when you click it. The CC number is never changed for
+  you.
+- **LED colours as the LED looks.** The colour boxes show how the LED looks on the pedal, not the raw
+  screen colour (e.g. 50,0,255 shows as light purple, as on the pedal). The value sent is what you pick.
+- **The same CC on two functions is a warning, not an error.** You can send and save; the check says
+  which functions share it. CC 0, values outside 0–127 and an on/off switch without a CC are still
+  errors.
+- **Pedal drawing:** the labels are the ones on the pedal (1–4, UP, A–D, DOWN). Click the top half of a
+  switch for the short press, the bottom half (with the LED ring) for the long press. Drag one switch
+  onto another to swap them; the *⋯* menu on a card copies, swaps short/long or clears. Click a row of
+  the display preview to edit it.
+- **Try mode:** press the switches on the drawing and watch the LEDs and the display preview change.
+  Nothing is sent.
+- **Before Send:** if the config is already on the pedal, the editor reads it first and lists what will
+  change.
+- **Back up all:** saves every config on the pedal into one ZIP file.
+- **Cheat sheet:** a printable page of what each switch does (print, or save as a picture).
+- **Help:** a short intro at first start, *?* marks next to the settings, and a dark mode.
+
+The FACTORY config, the file format and the USB connection are unchanged.
 
 ## What is new since 6.22.0-beta2
 
@@ -91,6 +133,7 @@ config with font sizes or hidden parts and starts with its built-in settings.
 ```
 e6cb613332b7a1316d4231d286eda970df0f1c93d8f95aa063cb0b4fb720d500  FM3_MC10Std_C6.23.2-font-beta1.uf2
 ba19cdf2fd470c45d9aec62a9df3b807885a0e873b4996d7b250212bf1bfd9de  mc10_konfig_editor_v1.39m-font-beta1.html
+e41de4736a4ebd04f392529fe6cfd3a63331078d96dc8bfb8cb76dac39f51a58  mc10_konfig_editor_v2.0m-font-beta3.html
 ```
 
 Independent firmware project · not affiliated with Fractal Audio Systems or PaintAudio

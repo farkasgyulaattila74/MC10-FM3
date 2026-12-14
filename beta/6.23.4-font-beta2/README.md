@@ -21,6 +21,7 @@ preset step, A–D scenes. The display font and layout settings are the same as 
 |---|---|
 | `FM3_MC10Std_C6.23.4-font-beta2.uf2` | The firmware. Load it the same way as before (guide, section 4). |
 | `mc10_konfig_editor_v2.3m-font-beta2.html` | The editor for this firmware. Open it in Chrome or Edge. |
+| `MC10_Setup_Guide_v3.3-beta1.pdf` | The setup guide for this firmware and editor (beta). |
 
 ## What is new
 
@@ -114,6 +115,7 @@ editor from that folder.
 ```
 18c490fb30981040b40ecb43b9597a8309a79de9084b83b953564a521ac1cdc7  FM3_MC10Std_C6.23.4-font-beta2.uf2
 09b51b26ea66b49e473585199030847871235605fd98c60610e0b899d6e21be3  mc10_konfig_editor_v2.3m-font-beta2.html
+09a0197ba0380c4ed5ea21e62a897edbb7a732347e5c51696b4df173264e6621  MC10_Setup_Guide_v3.3-beta1.pdf
 ```
 
 Independent firmware project · not affiliated with Fractal Audio Systems or PaintAudio

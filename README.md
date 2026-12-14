@@ -36,7 +36,7 @@ A foot controller layout built for playing live, treating the MC10 like a small 
 
 ## Beta: firmware 6.23.4-font-beta2 (any job on any switch, TAP colour, Tuner/Metronome off on preset change)
 
-The newest beta: [beta/6.23.4-font-beta2](beta/6.23.4-font-beta2). It contains the firmware and editor **v2.3m-font-beta2**. **Use the editor from that folder with this firmware.** It builds on 6.23.2-font-beta1 (same display font and layout settings).
+The newest beta: [beta/6.23.4-font-beta2](beta/6.23.4-font-beta2). It contains the firmware, editor **v2.3m-font-beta2** and setup guide **v3.3-beta1** ([PDF](beta/6.23.4-font-beta2/MC10_Setup_Guide_v3.3-beta1.pdf)). **Use the editor from that folder with this firmware.** It builds on 6.23.2-font-beta1 (same display font and layout settings).
 
 - **Any job on any switch:** on all ten switches, short and long press can each be an effect on/off (following an FM3 block and lighting a grid box), a scene, TAP, Preset + / Preset −, a single send or looper control. One rule: scene and on/off do not share a switch.
 - **TAP blinks in its own colour** (the left colour of the TAP press; black blinks orange), in time with the FM3.
@@ -45,7 +45,7 @@ The newest beta: [beta/6.23.4-font-beta2](beta/6.23.4-font-beta2). It contains t
 
 To go back to 6.23.2-font-beta1, first send the FACTORY config from the new editor, then load the older firmware and use its editor.
 
-It has been tested on the author's pedal (TAP colours, Tuner and Metronome off on preset change, scene changes, NOT SYNC); no other players have tested it yet. If you try it, please report what you find under **Issues**. The setup guide does not describe the new features yet.
+It has been tested on the author's pedal (TAP colours, Tuner and Metronome off on preset change, scene changes, NOT SYNC); no other players have tested it yet. If you try it, please report what you find under **Issues**. Setup guide v3.3-beta1 describes the new editor, the display layout settings and the new switch functions.
 
 ## Beta: firmware 6.23.2-font-beta1 (new display font)
 

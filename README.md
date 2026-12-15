@@ -34,9 +34,21 @@ A foot controller layout built for playing live, treating the MC10 like a small 
 
 **Read the setup guide first.** It covers the FM3 settings, assigning the effects, loading the firmware, the editor, and troubleshooting.
 
+## Beta: firmware 6.23.5-font-beta1 (16 and 18 pt)
+
+The newest beta: [beta/6.23.5-font-beta1](beta/6.23.5-font-beta1). It contains the firmware, editor **v2.4m-font-beta1** and setup guide **v3.3-beta2** ([PDF](beta/6.23.5-font-beta1/MC10_Setup_Guide_v3.3-beta2.pdf)). **Use the editor from that folder with this firmware.** It is 6.23.4-font-beta2 plus two larger font sizes; everything else is unchanged.
+
+- **16 and 18 pt** for every font size in the editor (grid labels, preset name, scene name, info rows, numbers). A 16 or 18 pt scene name fits even with all bottom rows shown — press **Fit rows**. Hiding the EXP, BATT and volume rows gives it more room.
+- The display is 240 pixels wide, so at 16 and 18 pt fewer letters fit: a long name ends in dots. The editor's drawing shows exactly what the pedal will show.
+- The editor sends a config with 16 or 18 pt only to a pedal with firmware 6.23.5-font-beta1 or newer.
+
+To go back to 6.23.4-font-beta2, first set every font size to 14 pt or smaller and send the config again, then load the older firmware and use its editor.
+
+On the author's pedal 16 and 18 pt fit on the display; the other checks are still open. If you try it, please report what you find under **Issues**.
+
 ## Beta: firmware 6.23.4-font-beta2 (any job on any switch, TAP colour, Tuner/Metronome off on preset change)
 
-The newest beta: [beta/6.23.4-font-beta2](beta/6.23.4-font-beta2). It contains the firmware, editor **v2.3m-font-beta2** and setup guide **v3.3-beta1** ([PDF](beta/6.23.4-font-beta2/MC10_Setup_Guide_v3.3-beta1.pdf)). **Use the editor from that folder with this firmware.** It builds on 6.23.2-font-beta1 (same display font and layout settings).
+The previous beta: [beta/6.23.4-font-beta2](beta/6.23.4-font-beta2). It contains the firmware, editor **v2.3m-font-beta2** and setup guide **v3.3-beta1** ([PDF](beta/6.23.4-font-beta2/MC10_Setup_Guide_v3.3-beta1.pdf)). **Use the editor from that folder with this firmware.** It builds on 6.23.2-font-beta1 (same display font and layout settings).
 
 - **Any job on any switch:** on all ten switches, short and long press can each be an effect on/off (following an FM3 block and lighting a grid box), a scene, TAP, Preset + / Preset −, a single send or looper control. One rule: scene and on/off do not share a switch.
 - **TAP blinks in its own colour** (the left colour of the TAP press; black blinks orange), in time with the FM3.

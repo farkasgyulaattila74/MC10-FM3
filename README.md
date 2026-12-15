@@ -44,7 +44,7 @@ The newest beta: [beta/6.23.5-font-beta1](beta/6.23.5-font-beta1). It contains t
 
 To go back to 6.23.4-font-beta2, first set every font size to 14 pt or smaller and send the config again, then load the older firmware and use its editor.
 
-On the author's pedal 16 and 18 pt fit on the display; the other checks are still open. If you try it, please report what you find under **Issues**.
+The author tested it for a full day on the pedal and uses it live; no other players have tested it yet. Try it at home before you take it on stage. If you try it, please report what you find under **Issues**.
 
 ## Beta: firmware 6.23.4-font-beta2 (any job on any switch, TAP colour, Tuner/Metronome off on preset change)
 
@@ -124,7 +124,7 @@ Switches are numbered 1–5 on the top row and 6–10 on the bottom row.
 | 8 + 9 | Delay channel A ↔ B |
 | 9 + 10 | Delay channel C ↔ D |
 
-In the editor you can change which effect and FM3 block sits on switches 1–3, the CC numbers and MIDI channel, the channel combos, the display, the colours and the start-up preset. The roles of switches 4–10 are fixed.
+In the editor you can change which effect and FM3 block sits on switches 1–3, the CC numbers and MIDI channel, the channel combos, the display, the colours and the start-up preset. The roles of switches 4–10 are fixed. (This is the released firmware 6.21.5. From the 6.23.3 beta on, any switch can do any job — see the beta sections above.)
 
 ## Config editor
 

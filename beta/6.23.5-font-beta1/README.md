@@ -4,8 +4,8 @@
 > Use editor **v2.4m-font-beta1** with firmware **6.23.5-font-beta1**.
 > For firmware 6.22.0-beta2 use editor **v1.36m** (in `beta/6.22.0-beta2`).
 
-**This is a beta.** On the author's pedal 16 and 18 pt fit on the display; the other checks are still open.
-Do not use it on stage yet.
+**This is a beta.** The author tested it for a full day on the pedal and uses it live; no other players have tested
+it yet. Try it at home before you take it on stage.
 
 This is 6.23.4-font-beta2 plus two larger font sizes. Everything else is unchanged.
 
